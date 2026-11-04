@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>My Image Gallery</h1>
+    <div class="buttons">
+
+        <button  class="active"data-filter="all">All</button>
+        <button  data-filter="flowers">Flowers</button>
+        <button data-filter="nature">  Nature</button>
+        <button data-filter="birds">Birds</button>
+        <button data-filter="cafe">Cafe</button>
+        <button data-filter="software">Software</button>
+        <button data-filter="snow">Snow</button>
+
+    </div>
+    
+    <div class="gallery">
+       <!--flower images-->
+        <img src="flow1 imf.jpg" class=" flowers" >
+        <img src="flow2 img.jpg" class=" flowers" >
+        <img src="birds2 img.webp" class=" birds">
+        <img src="birds3 img.jpg" class=" birds">
+        <img src="flow3 img.jpg" class=" flowers">
+        <img src="nature3 img.jpg" class=" nature">
+        <img src="nature4 img.jpg" class=" nature">
+        <img src="flow5.img" class=" flowers">
+        <img src="flow6 img.jpg" class=" flowers" >
+
+        <!--nature images-->
+        <img src="nature img.jpg" class=" nature">
+        <img src="nature2 img.jpg" class=" nature" >
+        <img src="nature5 img.jpg" class=" nature" >
+        <img src="nature6 img.jpg" class=" nature" >
+        <img src="https://picsum.photos/id/60/600/400" class=" software" >
+
+        <!--birds images-->
+        <img src="birds1 img.webp" class=" birds">
+        <img src="flow4 img.jpg" class=" flowers">
+        <img src="birds4 img.jpg" class=" birds">
+        <img src="birds5 img.jpg" class=" birds">
+        <img src="birds6 img.jpg" class=" birds">
+
+        <!--Picsum cafe-->
+        <img src="https://picsum.photos/id/1060/400/300" class=" cafe">
+        <img src="https://picsum.photos/id/431/400/300" class=" cafe">
+        <img src="https://picsum.photos/id/30/600/400" class=" cafe">
+         <img src="https://picsum.photos/id/999/600/400" class=" cafe">
+       
+
+        <!--Picsum software-->
+        <img src="https://picsum.photos/id/180/400/300" class=" software">
+        <img src="https://picsum.photos/id/1/400/300" class=" software">
+        <img src="https://picsum.photos/id/48/400/300" class=" software">
+        <img src="https://picsum.photos/id/2/400/300" class=" software">
+        <img src="https://picsum.photos/id/0/400/300" class=" software">
+
+         <!--Picsum snow-->
+           <img src="https://picsum.photos/id/676/600/400" class=" snow">
+           <img src="https://picsum.photos/id/698/600/400" class=" snow">
+           <img src="https://picsum.photos/id/229/600/400" class=" snow">
+           <img src="https://picsum.photos/id/79/600/400" class=" snow">
+          <img src="https://picsum.photos/id/95/600/400" class=" snow">
+           <img src="https://picsum.photos/id/29/600/400" class=" snow">
+
+           
+
+
+
+
+            <!--Lightbox-->
+         <div class="lightbox" id="lightbox">
+            <span class="close">&times;</span>
+            <button class="prev">&#10094;</button>
+           <img class="lightbox-img">
+           <button class="next">&#10095;</button>
+         </div> 
+</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
